@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LocalHost.STAGE_DB"
+  DTS:DTSID="{DC5A5EB7-1CFF-4D7C-93C2-1BFE1DAAD230}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.;Initial Catalog=STAGE_DB;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Nhom_19-{DC5A5EB7-1CFF-4D7C-93C2-1BFE1DAAD230}LocalHost.STAGE_DB;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LocalHost.FlightDelays_Metadata"
+  DTS:DTSID="{9869E4B6-98FC-4434-84A6-DC2EDBE81435}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.;Initial Catalog=FlightDelays_Metadata;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Nhom_19-{9869E4B6-98FC-4434-84A6-DC2EDBE81435}LocalHost.FlightDelays_Metadata;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
